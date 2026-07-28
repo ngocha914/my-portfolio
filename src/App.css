@@ -42,13 +42,39 @@ body {
 
 code {
   font-family: var(--mono);
-  font-size: 13px;
-  padding: 3px 8px;
-  border-radius: 4px;
-  background: var(--code-bg);
-  border: 1px solid var(--border);
-  color: var(--text-h);
+  font-size: 12px;
+  font-weight: 500;
+  padding: 4px 10px;
+  border-radius: 6px;
+  background-color: rgba(0, 0, 0, 0.03); /* 柔らかい淡い背景 */
+  border: 1px solid rgba(0, 0, 0, 0.08); /* 主張しすぎない細い枠線 */
+  color: #333333;
   display: inline-block;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  background: #08060d;
+  color: #ffffff;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  margin-top: 8px;
+}
+
+.btn-primary:hover {
+  opacity: 0.85;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(8, 6, 13, 0.2);
+}
+
+.btn-primary:active {
+  transform: translateY(0);
 }
 
 h1, h2, h3 {

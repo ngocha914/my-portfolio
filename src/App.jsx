@@ -155,24 +155,11 @@ export default function App() {
           </div>
 
           <a
-            href="https://akabanedai-fes.com/09/" 
+           href="https://akabanedai-fes.com/09/" 
             target="_blank"
             rel="noopener noreferrer"
-            style={{
-              display: 'inline-flex',
-              alignItems: 'center',
-              gap: '6px',
-              padding: '8px 16px',
-              background: '#08060d',
-              color: '#ffffff',
-              borderRadius: '6px',
-              fontSize: '14px',
-              fontWeight: 'bold',
-              textDecoration: 'none',
-              transition: 'all 0.2s ease',
-              marginTop: '8px'
-            }}
-          >
+            className="btn-primary"
+            >
             サイトを見る↗︎
           </a>
         </div>
@@ -206,18 +193,7 @@ export default function App() {
             href="https://github.com/s1f10250103"
             target="_blank"
             rel="noopener noreferrer"
-            style={{
-              display: 'inline-flex',
-              alignItems: 'center',
-              gap: '6px',
-              padding: '8px 16px',
-              background: '#08060d',
-              color: '#ffffff',
-              borderRadius: '6px',
-              fontSize: '14px',
-              fontWeight: 'bold',
-              textDecoration: 'none'
-            }}
+            className="btn-primary"
           >
             GitHub を見る↗︎
           </a>
