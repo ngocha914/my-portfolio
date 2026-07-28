@@ -99,6 +99,8 @@ export default function App() {
             <code>Next.js</code>
             <code>React</code>
             <code>TypeScript</code>
+            <code>Figma</code>
+            <code>Git/GitHub</code>
           </div>
         </div>
 
@@ -137,7 +139,7 @@ export default function App() {
           </p>
 
           <div style={{ marginBottom: '16px', fontSize: '14px', lineHeight: '1.6', color: '#1b1315' }}>
-            <strong style={{ color: '#08060d' }}>💡 取り組みと学び:</strong>
+            <strong style={{ color: '#08060d' }}>取り組みと学び:</strong>
             <ul style={{ margin: '8px 0 0', paddingLeft: '20px' }}>
               <li>先輩が書いたコードを参考に、React/Next.jsの適切な書き方や設計手法を学びながら実装</li>
               <li>Figmaで作成されたデザインの意図を汲み取り、レイアウトや表示が崩れないよう忠実にコードへ再現</li>
