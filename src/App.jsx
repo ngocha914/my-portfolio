@@ -138,27 +138,26 @@ export default function App() {
             <code>Git/GitHub</code>
           </div>
 
-          <a
-            href="https://akabanedai-fes.com/09/" 
-            target="_blank"
-            rel="noopener noreferrer"
-            style={{
-              display: 'inline-flex',
-              alignItems: 'center',
-              gap: '6px',
-              padding: '8px 16px',
-              background: 'rgba(140, 90, 60, 0.1)',
-              color: '#8c5a3c',
-              border: '1px solid rgba(140, 90, 60, 0.4)',
-              borderRadius: '6px',
-              fontSize: '14px',
-              fontWeight: 'bold',
-              textDecoration: 'none',
-              transition: 'all 0.2s ease',
-              marginTop: '8px'
-            }}
-          >
-            サイトを見る ↗
+         <a
+          href="https://akabanedai-fes.com/09/" 
+          target="_blank"
+          rel="noopener noreferrer"
+          style={{
+            display: 'inline-flex',
+            alignItems: 'center',
+            gap: '6px',
+            padding: '8px 16px',
+            background: '#08060d', // GitHubボタンと同じ黒色
+            color: '#ffffff',       // 白文字
+            borderRadius: '6px',
+            fontSize: '14px',
+            fontWeight: 'bold',
+            textDecoration: 'none',
+            transition: 'all 0.2s ease',
+            marginTop: '8px'
+          }}
+        >
+            サイトを見る
           </a>
         </div>
       </section>
@@ -188,7 +187,7 @@ export default function App() {
           </div>
 
           <a
-            href="https://github.com/s1f10250103" // ← ご自身のGitHubユーザー名/URLに変更してください
+            href="https://github.com/s1f10250103"
             target="_blank"
             rel="noopener noreferrer"
             style={{
@@ -204,7 +203,7 @@ export default function App() {
               textDecoration: 'none'
             }}
           >
-            GitHub を見る ↗
+            GitHub を見る
           </a>
         </div>
       </section>
