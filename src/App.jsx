@@ -13,7 +13,7 @@ export default function App() {
 
       <hr style={{ border: 'none', borderTop: '1px solid var(--border)', margin: '0 auto', maxWidth: '680px' }} />
 
-      {/* --- ABOUT & QUALIFICATIONS --- */}
+     {/* --- ABOUT & QUALIFICATIONS --- */}
       <section id="about" style={{ padding: '30px 0 0', maxWidth: '680px', margin: '0 auto' }}>
         <h2 style={{ fontSize: '24px', marginBottom: '16px', textAlign: 'left' }}>About & Qualifications</h2>
         <div style={{
@@ -24,24 +24,38 @@ export default function App() {
           textAlign: 'left',
           boxSizing: 'border-box'
         }}>
-          <span style={{
-            background: '#e5e4e7',
-            color: '#08060d',
-            border: '1px solid #d0cfd3',
-            padding: '2px 8px',
-            borderRadius: '4px',
-            fontSize: '12px',
-            fontWeight: 'bold'
-          }}>
-            国家資格
-          </span>
-          <h3 style={{ margin: '10px 0 4px', color: '#08060d', fontSize: '18px' }}>
-            基本情報技術者試験（FE）
-          </h3>
-          <p style={{ fontSize: '14px', margin: 0, color: '#6b6375' }}>取得済み 2026/04</p>
+          <div style={{ display: 'flex', flexDirection: 'column', gap: '14px', fontSize: '14px', lineHeight: '1.6', color: '#1b1315' }}>
+            <div>
+              <strong style={{ color: '#08060d', display: 'block', marginBottom: '2px' }}>所属</strong>
+              <span>東洋大学 情報連携学部（INIAD）（2025.04 入学）</span>
+            </div>
+
+            <div>
+              <strong style={{ color: '#08060d', display: 'block', marginBottom: '2px' }}>興味・関心</strong>
+              <span>フロントエンド開発（React / Next.js / TypeScript）
+              </span>
+            </div>
+
+            <div>
+              <strong style={{ color: '#08060d', display: 'block', marginBottom: '4px' }}>資格</strong>
+              <div style={{ display: 'flex', alignItems: 'center', gap: '8px', flexWrap: 'wrap' }}>
+                <span style={{
+                  background: '#e5e4e7',
+                  color: '#08060d',
+                  border: '1px solid #d0cfd3',
+                  padding: '2px 8px',
+                  borderRadius: '4px',
+                  fontSize: '12px',
+                  fontWeight: 'bold'
+                }}>
+                  国家資格
+                </span>
+                <span>基本情報技術者試験（FE）取得済み（2026.04）</span>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
-
       <hr style={{ border: 'none', borderTop: '1px solid var(--border)', margin: '30px auto', maxWidth: '680px' }} />
 
       {/* --- PROJECTS --- */}
@@ -138,25 +152,25 @@ export default function App() {
             <code>Git/GitHub</code>
           </div>
 
-         <a
-          href="https://akabanedai-fes.com/09/" 
-          target="_blank"
-          rel="noopener noreferrer"
-          style={{
-            display: 'inline-flex',
-            alignItems: 'center',
-            gap: '6px',
-            padding: '8px 16px',
-            background: '#08060d', // GitHubボタンと同じ黒色
-            color: '#ffffff',       // 白文字
-            borderRadius: '6px',
-            fontSize: '14px',
-            fontWeight: 'bold',
-            textDecoration: 'none',
-            transition: 'all 0.2s ease',
-            marginTop: '8px'
-          }}
-        >
+          <a
+            href="https://akabanedai-fes.com/09/" 
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: '6px',
+              padding: '8px 16px',
+              background: '#08060d', // GitHubボタンと同じ黒色
+              color: '#ffffff',       // 白文字
+              borderRadius: '6px',
+              fontSize: '14px',
+              fontWeight: 'bold',
+              textDecoration: 'none',
+              transition: 'all 0.2s ease',
+              marginTop: '8px'
+            }}
+          >
             サイトを見る
           </a>
         </div>
