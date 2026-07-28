@@ -27,7 +27,7 @@ export default function App() {
           <div style={{ display: 'flex', flexDirection: 'column', gap: '14px', fontSize: '14px', lineHeight: '1.6', color: '#1b1315' }}>
             <div>
               <strong style={{ color: '#08060d', display: 'block', marginBottom: '2px' }}>所属</strong>
-              <span>東洋大学 情報連携学部（INIAD）（2025.04 入学）</span>
+              <span>東洋大学 情報連携学部（INIAD） / 2025.04 入学</span>
             </div>
 
             <div>
@@ -50,7 +50,7 @@ export default function App() {
                 }}>
                   国家資格
                 </span>
-                <span>基本情報技術者試験（FE）取得済み（2026.04）</span>
+                <span>基本情報技術者試験（FE）取得済み / 2026.04</span>
               </div>
             </div>
           </div>
@@ -132,7 +132,7 @@ export default function App() {
           <h3 style={{ margin: '0 0 12px', color: '#08060d', fontSize: '20px', wordBreak: 'break-word' }}>
             東洋大学 第9回赤羽台祭 公式サイト制作
           </h3>
-          
+
           <p style={{ fontSize: '14px', lineHeight: '1.6', margin: '0 0 16px', color: '#1b1315' }}>
             多くの外部来場者に向けた情報発信を行うため、開発チームの一員として「タイムテーブル」および「ご来場の際の注意点」など主要2ページの実装を担当。
             Figmaを用いたデザイン部との連携や、スマートフォン閲覧を考慮した徹底的なレスポンシブ対応を実施しました。
@@ -163,8 +163,8 @@ export default function App() {
               alignItems: 'center',
               gap: '6px',
               padding: '8px 16px',
-              background: '#08060d', // GitHubボタンと同じ黒色
-              color: '#ffffff',       // 白文字
+              background: '#08060d',
+              color: '#ffffff',
               borderRadius: '6px',
               fontSize: '14px',
               fontWeight: 'bold',
@@ -173,7 +173,7 @@ export default function App() {
               marginTop: '8px'
             }}
           >
-            サイトを見る
+            サイトを見る↗︎
           </a>
         </div>
       </section>
@@ -219,10 +219,22 @@ export default function App() {
               textDecoration: 'none'
             }}
           >
-            GitHub を見る
+            GitHub を見る↗︎
           </a>
         </div>
       </section>
+      {/* --- FOOTER --- */}
+      <footer style={{
+        padding: '30px 0 0px',
+        textAlign: 'center',
+        borderTop: '1px solid var(--border)',
+        maxWidth: '680px',
+        margin: '0 auto'
+      }}>
+        <p style={{ fontSize: '12px', color: '#6b6375', margin: 0 }}>
+          © 2026 Portfolio. All rights reserved.
+        </p>
+      </footer>
     </div>
   );
 }
