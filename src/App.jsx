@@ -1,19 +1,213 @@
-function App() {
+export default function App() {
   return (
-    <>
+    <div id="root">
+      {/* --- HERO / TOP --- */}
+      <section id="hero" style={{ padding: '20px 0 10px', textAlign: 'center' }}>
+        <h1 style={{ padding: '16px 0' }}>Web Engineer & PM</h1>
+        <p style={{ maxWidth: '640px', margin: '0 auto 32px', color: 'var(--text)', lineHeight: '1.6' }}>
+          大学祭公式Webサイトのプロジェクトマネージャー（PM）を担当。
+          <br />
+          React / Next.js によるフロントエンド開発経験を活かし、チームでのサイト制作に取り組んでいます。
+        </p>
+      </section>
 
-      <section id="about">
-        <h2>Qualifications</h2>
-        <div className="qualification-card">
-          <span className="badge">国家資格</span>
-          <div className="qual-info">
-            <h3>基本情報技術者試験（FE）</h3>
-            <p className="date">2026年4月 取得</p>
-          </div>
+      <hr style={{ border: 'none', borderTop: '1px solid var(--border)', margin: '0 auto', maxWidth: '680px' }} />
+
+      {/* --- ABOUT & QUALIFICATIONS --- */}
+      <section id="about" style={{ padding: '30px 0 0', maxWidth: '680px', margin: '0 auto' }}>
+        <h2 style={{ fontSize: '24px', marginBottom: '16px', textAlign: 'left' }}>About & Qualifications</h2>
+        <div style={{
+          background: '#f3f4f6',
+          border: '1px solid #e5e4e7',
+          borderRadius: '8px',
+          padding: '20px 24px',
+          textAlign: 'left',
+          boxSizing: 'border-box'
+        }}>
+          <span style={{
+            background: '#e5e4e7',
+            color: '#08060d',
+            border: '1px solid #d0cfd3',
+            padding: '2px 8px',
+            borderRadius: '4px',
+            fontSize: '12px',
+            fontWeight: 'bold'
+          }}>
+            国家資格
+          </span>
+          <h3 style={{ margin: '10px 0 4px', color: '#08060d', fontSize: '18px' }}>
+            基本情報技術者試験（FE）
+          </h3>
+          <p style={{ fontSize: '14px', margin: 0, color: '#6b6375' }}>取得済み 2026/04</p>
         </div>
       </section>
-    </>
+
+      <hr style={{ border: 'none', borderTop: '1px solid var(--border)', margin: '30px auto', maxWidth: '680px' }} />
+
+      {/* --- PROJECTS --- */}
+      <section id="projects" style={{ padding: '0 0 30px', maxWidth: '680px', margin: '0 auto' }}>
+        <h2 style={{ fontSize: '24px', marginBottom: '16px', textAlign: 'left' }}>Projects</h2>
+
+        {/* --- 2026年（現在進行中：PM） --- */}
+        <div style={{
+          background: '#f3f4f6',
+          border: '1px solid #e5e4e7',
+          borderRadius: '8px',
+          padding: '24px',
+          margin: '0 0 24px 0',
+          textAlign: 'left',
+          boxSizing: 'border-box'
+        }}>
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '12px', flexWrap: 'wrap', gap: '8px' }}>
+            <span style={{
+              background: 'rgba(140, 90, 60, 0.1)',
+              color: '#8c5a3c',
+              border: '1px solid rgba(140, 90, 60, 0.4)',
+              padding: '2px 8px',
+              borderRadius: '4px',
+              fontSize: '12px',
+              fontWeight: 'bold'
+            }}>
+              2026.05 - 現在
+            </span>
+            <span style={{ fontSize: '13px', color: '#6b6375' }}>Project Manager</span>
+          </div>
+
+          <h3 style={{ margin: '0 0 12px', color: '#08060d', fontSize: '20px', wordBreak: 'break-word' }}>
+            東洋大学 第10回赤羽台祭 公式サイト制作（PM）
+          </h3>
+          <p style={{ fontSize: '14px', lineHeight: '1.6', margin: '0 0 16px', color: '#1b1315' }}>
+            開発チームのプロジェクトマネージャーとして全体の進行管理を担当。
+            昨年の開発経験を活かし、チーム全体での連携やスケジュールの策定など、スムーズな開発に向けた準備を進めています。
+          </p>
+          <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap' }}>
+            <code>PM</code>
+            <code>Next.js</code>
+            <code>React</code>
+            <code>TypeScript</code>
+          </div>
+        </div>
+
+        {/* --- 2025年（フロントエンド開発） --- */}
+        <div style={{
+          background: '#f3f4f6',
+          border: '1px solid #e5e4e7',
+          borderRadius: '8px',
+          padding: '24px',
+          margin: '0',
+          textAlign: 'left',
+          boxSizing: 'border-box'
+        }}>
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '12px', flexWrap: 'wrap', gap: '8px' }}>
+            <span style={{
+              background: '#e5e4e7',
+              color: '#08060d',
+              border: '1px solid #d0cfd3',
+              padding: '2px 8px',
+              borderRadius: '4px',
+              fontSize: '12px',
+              fontWeight: 'bold'
+            }}>
+              2025.06 - 2025.11
+            </span>
+            <span style={{ fontSize: '13px', color: '#6b6375' }}>Frontend Developer</span>
+          </div>
+
+          <h3 style={{ margin: '0 0 12px', color: '#08060d', fontSize: '20px', wordBreak: 'break-word' }}>
+            東洋大学 第9回赤羽台祭 公式サイト制作
+          </h3>
+          
+          <p style={{ fontSize: '14px', lineHeight: '1.6', margin: '0 0 16px', color: '#1b1315' }}>
+            多くの外部来場者に向けた情報発信を行うため、開発チームの一員として「タイムテーブル」および「ご来場の際の注意点」など主要2ページの実装を担当。
+            Figmaを用いたデザイン部との連携や、スマートフォン閲覧を考慮した徹底的なレスポンシブ対応を実施しました。
+          </p>
+
+          <div style={{ marginBottom: '16px', fontSize: '14px', lineHeight: '1.6', color: '#1b1315' }}>
+            <strong style={{ color: '#08060d' }}>💡 取り組みと学び:</strong>
+            <ul style={{ margin: '8px 0 0', paddingLeft: '20px' }}>
+              <li>先輩が書いたコードを参考に、React/Next.jsの適切な書き方や設計手法を学びながら実装</li>
+              <li>Figmaで作成されたデザインの意図を汲み取り、レイアウトや表示が崩れないよう忠実にコードへ再現</li>
+            </ul>
+          </div>
+
+          <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap', marginBottom: '16px' }}>
+            <code>Next.js</code>
+            <code>React</code>
+            <code>TypeScript</code>
+            <code>Figma</code>
+            <code>Git/GitHub</code>
+          </div>
+
+          <a
+            href="https://akabanedai-fes.com/09/" 
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: '6px',
+              padding: '8px 16px',
+              background: 'rgba(140, 90, 60, 0.1)',
+              color: '#8c5a3c',
+              border: '1px solid rgba(140, 90, 60, 0.4)',
+              borderRadius: '6px',
+              fontSize: '14px',
+              fontWeight: 'bold',
+              textDecoration: 'none',
+              transition: 'all 0.2s ease',
+              marginTop: '8px'
+            }}
+          >
+            サイトを見る ↗
+          </a>
+        </div>
+      </section>
+
+      <hr style={{ border: 'none', borderTop: '1px solid var(--border)', margin: '30px auto', maxWidth: '680px' }} />
+
+      {/* --- LINKS / CONTACT --- */}
+      <section id="links" style={{ padding: '0 0 60px', maxWidth: '680px', margin: '0 auto' }}>
+        <h2 style={{ fontSize: '24px', marginBottom: '16px', textAlign: 'left' }}>Links</h2>
+        
+        <div style={{
+          background: '#f3f4f6',
+          border: '1px solid #e5e4e7',
+          borderRadius: '8px',
+          padding: '20px 24px',
+          textAlign: 'left',
+          boxSizing: 'border-box',
+          display: 'flex',
+          alignItems: 'center',
+          justify: 'space-between',
+          flexWrap: 'wrap',
+          gap: '12px'
+        }}>
+          <div>
+            <h3 style={{ fontSize: '16px', color: '#08060d', margin: '0 0 4px' }}>GitHub</h3>
+            <p style={{ fontSize: '13px', color: '#6b6375', margin: 0 }}>個人制作物や学習中のコードリポジトリを公開しています。</p>
+          </div>
+
+          <a
+            href="https://github.com/s1f10250103" // ← ご自身のGitHubユーザー名/URLに変更してください
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: '6px',
+              padding: '8px 16px',
+              background: '#08060d',
+              color: '#ffffff',
+              borderRadius: '6px',
+              fontSize: '14px',
+              fontWeight: 'bold',
+              textDecoration: 'none'
+            }}
+          >
+            GitHub を見る ↗
+          </a>
+        </div>
+      </section>
+    </div>
   );
 }
-
-export default App;
