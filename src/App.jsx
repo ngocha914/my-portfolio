@@ -2,8 +2,8 @@ export default function App() {
   return (
     <div id="root">
       {/* --- HERO / TOP --- */}
-      <section id="hero" style={{ padding: '20px 0 10px', textAlign: 'center' }}>
-        <h1 style={{ padding: '16px 0' }}>Web Engineer & PM</h1>
+      <section id="hero" style={{ padding: '0px 0px 10px', textAlign: 'center' }}>
+        <h1 style={{ padding: '0px 0px 20px' }}>Web Engineer & PM</h1>
         <p style={{ maxWidth: '640px', margin: '0 auto 32px', color: 'var(--text)', lineHeight: '1.6' }}>
           大学祭公式Webサイトのプロジェクトマネージャー（PM）を担当。
           <br />
@@ -96,7 +96,7 @@ export default function App() {
           </p>
           <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap' }}>
             <code>PM</code>
-            <code>Next.js</code>
+            <code>Tanstack Start</code>
             <code>React</code>
             <code>TypeScript</code>
             <code>Figma</code>
@@ -155,7 +155,7 @@ export default function App() {
           </div>
 
           <a
-           href="https://akabanedai-fes.com/09/" 
+           href="https://akabanedai-fes.com/09/"
             target="_blank"
             rel="noopener noreferrer"
             className="btn-primary"
@@ -170,7 +170,7 @@ export default function App() {
       {/* --- LINKS / CONTACT --- */}
       <section id="links" style={{ padding: '0 0 60px', maxWidth: '680px', margin: '0 auto' }}>
         <h2 style={{ fontSize: '24px', marginBottom: '16px', textAlign: 'left' }}>Links</h2>
-        
+
         <div style={{
           background: '#f3f4f6',
           border: '1px solid #e5e4e7',
