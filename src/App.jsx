@@ -198,6 +198,35 @@ export default function App() {
             GitHub を見る↗︎
           </a>
         </div>
+        {/* Contact Form Card（ここを追加） */}
+        <div style={{
+          background: '#f3f4f6',
+          border: '1px solid #e5e4e7',
+          borderRadius: '8px',
+          padding: '20px 24px',
+          marginTop: '24px',
+          textAlign: 'left',
+          boxSizing: 'border-box',
+          display: 'flex',
+          alignItems: 'center',
+          justify: 'space-between',
+          flexWrap: 'wrap',
+          gap: '12px'
+        }}>
+          <div>
+            <h3 style={{ fontSize: '16px', color: '#08060d', margin: '0 0 4px' }}>Contact</h3>
+            <p style={{ fontSize: '13px', color: '#6b6375', margin: 0 }}>ポートフォリオに関するご連絡・お問い合わせはこちらから受け付けています。</p>
+          </div>
+
+          <a
+            href="https://forms.gle/nt1zQ4MFSA5ds5WR6"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-primary"
+          >
+            フォームを開く↗︎
+          </a>
+        </div>
       </section>
       {/* --- FOOTER --- */}
       <footer style={{
