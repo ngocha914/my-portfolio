@@ -59,7 +59,7 @@ export default function App() {
       <hr style={{ border: 'none', borderTop: '1px solid var(--border)', margin: '30px auto', maxWidth: '680px' }} />
 
       {/* --- PROJECTS --- */}
-      <section id="projects" style={{ padding: '0 0 30px', maxWidth: '680px', margin: '0 auto' }}>
+      <section id="projects" style={{ padding: '0px', maxWidth: '680px', margin: '0 auto' }}>
         <h2 style={{ fontSize: '24px', marginBottom: '16px', textAlign: 'left' }}>Projects</h2>
 
         {/* --- 2026年（現在進行中：PM） --- */}
@@ -168,7 +168,7 @@ export default function App() {
       <hr style={{ border: 'none', borderTop: '1px solid var(--border)', margin: '30px auto', maxWidth: '680px' }} />
 
       {/* --- LINKS / CONTACT --- */}
-      <section id="links" style={{ padding: '0 0 60px', maxWidth: '680px', margin: '0 auto' }}>
+      <section id="links" style={{ padding: '0 0 30px', maxWidth: '680px', margin: '0 auto' }}>
         <h2 style={{ fontSize: '24px', marginBottom: '16px', textAlign: 'left' }}>Links</h2>
 
         <div style={{
