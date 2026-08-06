@@ -32,8 +32,10 @@ export default function App() {
 
             <div>
               <strong style={{ color: '#08060d', display: 'block', marginBottom: '2px' }}>興味・関心</strong>
-              <span>フロントエンド開発（React / Next.js / TypeScript）
-              </span>
+              <ul style={{ margin: 0, paddingLeft: '18px', display: 'flex', flexDirection: 'column', gap: '4px' }}>
+                <li>React / TypeScript を用いたフロントエンド開発</li>
+                <li>チームでのプロダクト開発</li>
+              </ul>
             </div>
 
             <div>
@@ -180,7 +182,7 @@ export default function App() {
           boxSizing: 'border-box',
           display: 'flex',
           alignItems: 'center',
-          justify: 'space-between',
+          justifyContent: 'space-between',
           flexWrap: 'wrap',
           gap: '12px'
         }}>
@@ -209,7 +211,7 @@ export default function App() {
           boxSizing: 'border-box',
           display: 'flex',
           alignItems: 'center',
-          justify: 'space-between',
+          justifyContent: 'space-between',
           flexWrap: 'wrap',
           gap: '12px'
         }}>
