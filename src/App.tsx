@@ -13,7 +13,7 @@ export default function App() {
 
       <hr style={{ border: 'none', borderTop: '1px solid var(--border)', margin: '0 auto', maxWidth: '680px' }} />
 
-     {/* --- ABOUT & QUALIFICATIONS --- */}
+      {/* --- ABOUT & QUALIFICATIONS --- */}
       <section id="about" style={{ padding: '30px 0 0', maxWidth: '680px', margin: '0 auto' }}>
         <h2 style={{ fontSize: '24px', marginBottom: '16px', textAlign: 'left' }}>About & Qualifications</h2>
         <div style={{
@@ -31,7 +31,7 @@ export default function App() {
             </div>
 
             <div>
-              <strong style={{ color: '#08060d', display: 'block', marginBottom: '2px' }}>興味・関心</strong>
+              <strong style={{ color: '#08060d', display: 'block', marginBottom: '4px' }}>興味・関心</strong>
               <ul style={{ margin: 0, paddingLeft: '18px', display: 'flex', flexDirection: 'column', gap: '4px' }}>
                 <li>React / TypeScript を用いたフロントエンド開発</li>
                 <li>チームでのプロダクト開発</li>
@@ -58,6 +58,7 @@ export default function App() {
           </div>
         </div>
       </section>
+
       <hr style={{ border: 'none', borderTop: '1px solid var(--border)', margin: '30px auto', maxWidth: '680px' }} />
 
       {/* --- PROJECTS --- */}
@@ -96,13 +97,20 @@ export default function App() {
             開発チームのプロジェクトマネージャーとして全体の進行管理を担当。
             昨年の開発経験を活かし、チーム全体での連携やスケジュールの策定など、スムーズな開発に向けた準備を進めています。
           </p>
-          <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap' }}>
+
+          <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap', marginBottom: '16px' }}>
             <code>PM</code>
             <code>Tanstack Start</code>
             <code>React</code>
             <code>TypeScript</code>
             <code>Figma</code>
             <code>Git/GitHub</code>
+          </div>
+
+          <div>
+            <span className="btn-primary" style={{ display: 'inline-block', cursor: 'default', opacity: 0.85 }}>
+              🔒 2026年秋 公開予定
+            </span>
           </div>
         </div>
 
@@ -157,11 +165,12 @@ export default function App() {
           </div>
 
           <a
-           href="https://akabanedai-fes.com/09/"
+            href="https://akabanedai-fes.com/09/"
             target="_blank"
             rel="noopener noreferrer"
             className="btn-primary"
-            >
+            style={{ display: 'inline-block' }}
+          >
             サイトを見る↗︎
           </a>
         </div>
@@ -200,7 +209,8 @@ export default function App() {
             GitHub を見る↗︎
           </a>
         </div>
-        {/* Contact Form Card（ここを追加） */}
+
+        {/* Contact Form Card */}
         <div style={{
           background: '#f3f4f6',
           border: '1px solid #e5e4e7',
@@ -230,6 +240,7 @@ export default function App() {
           </a>
         </div>
       </section>
+
       {/* --- FOOTER --- */}
       <footer style={{
         padding: '30px 0 0px',
