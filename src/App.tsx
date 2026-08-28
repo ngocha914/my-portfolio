@@ -221,8 +221,8 @@ export default function App() {
           </div>
 
           <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap', marginBottom: '16px' }}>
-            <code>Next.js 15</code>
-            <code>React 18</code>
+            <code>Next.js</code>
+            <code>React</code>
             <code>TypeScript</code>
             <code>CSS Modules</code>
             <code>Vercel</code>
@@ -238,21 +238,26 @@ export default function App() {
               プレイする↗︎
             </a>
             <a
-              href="https://github.com/s1f10250103/othello"
-              target="_blank"
-              rel="noopener noreferrer"
-              style={{
-                display: 'inline-block',
-                background: '#ffffff',
-                color: '#08060d',
-                border: '1px solid #d0cfd3',
-                padding: '8px 16px',
-                borderRadius: '6px',
-                fontSize: '14px',
-                fontWeight: 'bold',
-                textDecoration: 'none'
-              }}
-            >
+    href="https://github.com/s1f10250103/othello"
+    target="_blank"
+    rel="noopener noreferrer"
+    style={{
+      display: 'inline-flex',
+      alignItems: 'center',
+      gap: '6px',
+      padding: '8px 16px',
+      background: '#ffffff',
+      color: '#08060d',
+      border: '1px solid #d0cfd3',
+      borderRadius: '6px',
+      fontSize: '14px',
+      fontWeight: 'bold',
+      textDecoration: 'none',
+      transition: 'all 0.2s ease',
+      marginTop: '8px',
+      boxSizing: 'border-box'
+    }}
+  >
               GitHub↗︎
             </a>
           </div>
