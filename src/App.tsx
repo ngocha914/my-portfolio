@@ -220,14 +220,6 @@ export default function App() {
             </ul>
           </div>
 
-          <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap', marginBottom: '16px' }}>
-            <code>Next.js</code>
-            <code>React</code>
-            <code>TypeScript</code>
-            <code>CSS Modules</code>
-            <code>Vercel</code>
-          </div>
-
           <div style={{ display: 'flex', gap: '12px', flexWrap: 'wrap' }}>
             <a
               href="https://othello-phi.vercel.app/"
@@ -238,26 +230,11 @@ export default function App() {
               プレイする↗︎
             </a>
             <a
-    href="https://github.com/s1f10250103/othello"
-    target="_blank"
-    rel="noopener noreferrer"
-    style={{
-      display: 'inline-flex',
-      alignItems: 'center',
-      gap: '6px',
-      padding: '8px 16px',
-      background: '#ffffff',
-      color: '#08060d',
-      border: '1px solid #d0cfd3',
-      borderRadius: '6px',
-      fontSize: '14px',
-      fontWeight: 'bold',
-      textDecoration: 'none',
-      transition: 'all 0.2s ease',
-      marginTop: '8px',
-      boxSizing: 'border-box'
-    }}
-  >
+              href="https://github.com/s1f10250103/othello"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-secondary"
+            >
               GitHub↗︎
             </a>
           </div>
