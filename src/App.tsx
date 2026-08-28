@@ -230,7 +230,7 @@ export default function App() {
               プレイする↗︎
             </a>
             <a
-              href="https://github.com/s1f10250103/othello"
+              href="https://github.com/ngocha914/othello"
               target="_blank"
               rel="noopener noreferrer"
               className="btn-secondary"
@@ -328,7 +328,7 @@ export default function App() {
           </div>
 
           <a
-            href="https://github.com/s1f10250103"
+            href="https://github.com/ngocha914"
             target="_blank"
             rel="noopener noreferrer"
             className="btn-primary"
