@@ -122,92 +122,6 @@ export default function App() {
       <section id="projects" style={{ padding: '0px', maxWidth: '680px', margin: '0 auto' }}>
         <h2 style={{ fontSize: '24px', marginBottom: '16px', textAlign: 'left' }}>Projects</h2>
 
-        {/* 2026年（オセロ Webアプリ） */}
-        <div style={{
-          background: '#f3f4f6',
-          border: '1px solid #e5e4e7',
-          borderRadius: '8px',
-          padding: '24px',
-          margin: '0 0 24px 0',
-          textAlign: 'left',
-          boxSizing: 'border-box'
-        }}>
-          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '12px', flexWrap: 'wrap', gap: '8px' }}>
-            <span style={{
-              background: '#e5e4e7',
-              color: '#08060d',
-              border: '1px solid #d0cfd3',
-              padding: '2px 8px',
-              borderRadius: '4px',
-              fontSize: '12px',
-              fontWeight: 'bold'
-            }}>
-              2025.07
-            </span>
-            <span style={{ fontSize: '13px', color: '#6b6375' }}>Personal Project</span>
-          </div>
-
-          <h3 style={{ margin: '0 0 12px', color: '#08060d', fontSize: '20px', wordBreak: 'break-word' }}>
-            オセロ Webアプリケーション
-          </h3>
-          <p style={{ fontSize: '14px', lineHeight: '1.6', margin: '0 0 16px', color: '#1b1315' }}>
-            Next.js 15 / TypeScript を用いたブラウザ向けオセロゲーム。盤面状態の管理と8方向の挟み込み・反転判定および勝敗判定ロジックを実装。
-          </p>
-
-          <div style={{ marginBottom: '16px', fontSize: '14px', lineHeight: '1.6', color: '#1b1315' }}>
-            <strong style={{ color: '#08060d' }}>取り組みと工夫:</strong>
-            <ul style={{ margin: '8px 0 0', paddingLeft: '20px', display: 'flex', flexDirection: 'column', gap: '6px' }}>
-              <li>8×8マスの盤面状態をモデル化し、クリックマスから8方向の挟み込み・反転条件を探索・実行するアルゴリズムを TypeScript で型安全に実装</li>
-              <li>ESLint 9 (Flat Config) や Stylelint、happy-css-modules による厳格な静的解析とコード品質の担保</li>
-            </ul>
-          </div>
-
-          <div style={{ marginBottom: '16px', fontSize: '14px', lineHeight: '1.6', color: '#1b1315' }}>
-            <strong style={{ color: '#08060d' }}>今後の展望（Roadmap）:</strong>
-            <ul style={{ margin: '8px 0 0', paddingLeft: '20px', display: 'flex', flexDirection: 'column', gap: '6px' }}>
-              <li>ミニマックス法や αβ 探索を用いた CPU 対戦 AI の実装</li>
-              <li>設置可能マスのハイライト表示およびパス・スキップ判定の自動化</li>
-            </ul>
-          </div>
-
-          <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap', marginBottom: '16px' }}>
-            <code>Next.js 15</code>
-            <code>React 18</code>
-            <code>TypeScript</code>
-            <code>CSS Modules</code>
-            <code>Vercel</code>
-          </div>
-
-          <div style={{ display: 'flex', gap: '12px', flexWrap: 'wrap' }}>
-            <a
-              href="https://YOUR-OTHELLO-URL.vercel.app"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn-primary"
-            >
-              プレイする↗︎
-            </a>
-            <a
-              href="https://github.com/s1f10250103/othello"
-              target="_blank"
-              rel="noopener noreferrer"
-              style={{
-                display: 'inline-block',
-                background: '#ffffff',
-                color: '#08060d',
-                border: '1px solid #d0cfd3',
-                padding: '8px 16px',
-                borderRadius: '6px',
-                fontSize: '14px',
-                fontWeight: 'bold',
-                textDecoration: 'none'
-              }}
-            >
-              GitHub↗︎
-            </a>
-          </div>
-        </div>
-
         {/* 2026年（PM） */}
         <div style={{
           background: '#f3f4f6',
@@ -254,6 +168,93 @@ export default function App() {
             <span className="btn-primary" style={{ display: 'inline-block', cursor: 'default', opacity: 0.85 }}>
               🔒 2026年秋 公開予定
             </span>
+          </div>
+        </div>
+
+        {/* 2026年（オセロ Webアプリ） */}
+        <div style={{
+          background: '#f3f4f6',
+          border: '1px solid #e5e4e7',
+          borderRadius: '8px',
+          padding: '24px',
+          margin: '0 0 24px 0',
+          textAlign: 'left',
+          boxSizing: 'border-box'
+        }}>
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '12px', flexWrap: 'wrap', gap: '8px' }}>
+            <span style={{
+              background: '#e5e4e7',
+              color: '#08060d',
+              border: '1px solid #d0cfd3',
+              padding: '2px 8px',
+              borderRadius: '4px',
+              fontSize: '12px',
+              fontWeight: 'bold'
+            }}>
+              2025.07
+            </span>
+            <span style={{ fontSize: '13px', color: '#6b6375' }}>Personal Project</span>
+          </div>
+
+          <h3 style={{ margin: '0 0 12px', color: '#08060d', fontSize: '20px', wordBreak: 'break-word' }}>
+            オセロ Webアプリケーション
+          </h3>
+          <p style={{ fontSize: '14px', lineHeight: '1.6', margin: '0 0 16px', color: '#1b1315' }}>
+            Next.js 15 / TypeScript を用いたブラウザ向けオセロゲーム。盤面状態の管理と8方向の挟み込み・反転判定および勝敗判定ロジックを実装。
+          </p>
+
+          <div style={{ marginBottom: '16px', fontSize: '14px', lineHeight: '1.6', color: '#1b1315' }}>
+            <strong style={{ color: '#08060d' }}>取り組みと工夫:</strong>
+            <ul style={{ margin: '8px 0 0', paddingLeft: '20px', display: 'flex', flexDirection: 'column', gap: '6px' }}>
+              <li>8×8マスの盤面状態をモデル化し、クリックマスから8方向の挟み込み・反転条件を探索・実行するアルゴリズムを TypeScript で型安全に実装</li>
+              <li>ESLint 9 (Flat Config) や Stylelint、happy-css-modules による厳格な静的解析とコード品質の担保</li>
+            </ul>
+          </div>
+
+          <div style={{ marginBottom: '16px', fontSize: '14px', lineHeight: '1.6', color: '#1b1315' }}>
+            <strong style={{ color: '#08060d' }}>今後の展望（Roadmap）:</strong>
+            <ul style={{ margin: '8px 0 0', paddingLeft: '20px', display: 'flex', flexDirection: 'column', gap: '6px' }}>
+              <li>合法手（配置可能マス）のハイライト表示およびホバー時の反転プレビュー</li>
+              <li>手詰まり時の自動パス判定・勝敗モーダル表示と一手戻す（Undo）機能</li>
+              <li>ミニマックス法・αβ探索を用いた探索AI（CPU対戦）の実装</li>
+            </ul>
+          </div>
+
+          <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap', marginBottom: '16px' }}>
+            <code>Next.js 15</code>
+            <code>React 18</code>
+            <code>TypeScript</code>
+            <code>CSS Modules</code>
+            <code>Vercel</code>
+          </div>
+
+          <div style={{ display: 'flex', gap: '12px', flexWrap: 'wrap' }}>
+            <a
+              href="https://othello-phi.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-primary"
+            >
+              プレイする↗︎
+            </a>
+            <a
+              href="https://github.com/s1f10250103/othello"
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{
+                display: 'inline-block',
+                background: '#ffffff',
+                color: '#08060d',
+                border: '1px solid #d0cfd3',
+                padding: '8px 16px',
+                borderRadius: '6px',
+                fontSize: '14px',
+                fontWeight: 'bold',
+                textDecoration: 'none'
+              }}
+            >
+              GitHub↗︎
+            </a>
           </div>
         </div>
 
