@@ -1,7 +1,6 @@
 export default function App() {
   return (
-    <div id="root">
-      {/* --- HERO / TOP --- */}
+    <>
       <section id="hero" style={{ padding: '0px 0px 10px', textAlign: 'center' }}>
         <h1 style={{ padding: '0px 0px 20px' }}>Web Engineer & PM</h1>
         <p style={{ maxWidth: '640px', margin: '0 auto 32px', color: 'var(--text)', lineHeight: '1.6' }}>
@@ -13,7 +12,6 @@ export default function App() {
 
       <hr style={{ border: 'none', borderTop: '1px solid var(--border)', margin: '0 auto', maxWidth: '680px' }} />
 
-      {/* --- ABOUT & QUALIFICATIONS --- */}
       <section id="about" style={{ padding: '30px 0 0', maxWidth: '680px', margin: '0 auto' }}>
         <h2 style={{ fontSize: '24px', marginBottom: '16px', textAlign: 'left' }}>About & Qualifications</h2>
         <div style={{
@@ -164,11 +162,15 @@ export default function App() {
             <code>Git/GitHub</code>
           </div>
 
-          <div>
-            <span className="btn-primary" style={{ display: 'inline-block', cursor: 'default', opacity: 0.85 }}>
-              🔒 2026年秋 公開予定
-            </span>
-          </div>
+            <a
+            href="https://akabanedai-fes.com/10/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-primary"
+            style={{ display: 'inline-block' }}
+          >
+            サイトを見る↗︎
+          </a>
         </div>
 
         {/* 2026年（オセロ Webアプリ） */}
@@ -304,11 +306,9 @@ export default function App() {
 
       <hr style={{ border: 'none', borderTop: '1px solid var(--border)', margin: '30px auto', maxWidth: '680px' }} />
 
-      {/* --- LINKS / CONTACT --- */}
       <section id="links" style={{ padding: '0 0 30px', maxWidth: '680px', margin: '0 auto' }}>
         <h2 style={{ fontSize: '24px', marginBottom: '16px', textAlign: 'left' }}>Links</h2>
 
-        {/* GitHub Card */}
         <div style={{
           background: '#f3f4f6',
           border: '1px solid #e5e4e7',
@@ -337,7 +337,6 @@ export default function App() {
           </a>
         </div>
 
-        {/* Contact Form Card */}
         <div style={{
           background: '#f3f4f6',
           border: '1px solid #e5e4e7',
@@ -380,6 +379,6 @@ export default function App() {
           © 2026 Portfolio. All rights reserved.
         </p>
       </footer>
-    </div>
+    </>
   );
 }

@@ -3,18 +3,6 @@
   --text-h: #08060d;
   --bg-white: #f8f9fa;
   --border: #e5e4e7;
-  --code-bg: #f4f3ec;
-
-  --accent: #aa3bff;
-  --accent-bg: rgba(170, 59, 255, 0.1);
-  --accent-border: rgba(170, 59, 255, 0.5);
-  
-  /* 茶色系にする場合はこちらを使用
-  --accent: #8c5a3c;
-  --accent-bg: rgba(140, 90, 60, 0.1);
-  --accent-border: rgba(140, 90, 60, 0.4);
-  */
-
   --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
   --mono: ui-monospace, Consolas, monospace;
 
