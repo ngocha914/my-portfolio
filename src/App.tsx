@@ -140,7 +140,7 @@ export default function App() {
               fontSize: '12px',
               fontWeight: 'bold'
             }}>
-              2026.05 - 現在
+              2026.05 ~ 現在
             </span>
             <span style={{ fontSize: '13px', color: '#6b6375' }}>Project Manager</span>
           </div>
@@ -192,7 +192,7 @@ export default function App() {
               fontSize: '12px',
               fontWeight: 'bold'
             }}>
-              2025.07
+              2025.07 ~
             </span>
             <span style={{ fontSize: '13px', color: '#6b6375' }}>Personal Project</span>
           </div>
@@ -261,7 +261,7 @@ export default function App() {
               fontSize: '12px',
               fontWeight: 'bold'
             }}>
-              2025.06 - 2025.11
+              2025.06 ~ 2025.11
             </span>
             <span style={{ fontSize: '13px', color: '#6b6375' }}>Frontend Developer</span>
           </div>
