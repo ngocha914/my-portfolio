@@ -301,6 +301,65 @@ export default function App() {
             サイトを見る↗︎
           </a>
         </div>
+
+        {/* 授業制作（OpenGL作品のWeb再現） */}
+        <div style={{
+          background: '#f3f4f6',
+          border: '1px solid #e5e4e7',
+          borderRadius: '8px',
+          padding: '24px',
+          margin: '24px 0 0 0',
+          textAlign: 'left',
+          boxSizing: 'border-box'
+        }}>
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '12px', flexWrap: 'wrap', gap: '8px' }}>
+            <span style={{
+              background: '#e5e4e7',
+              color: '#08060d',
+              border: '1px solid #d0cfd3',
+              padding: '2px 8px',
+              borderRadius: '4px',
+              fontSize: '12px',
+              fontWeight: 'bold'
+            }}>
+              授業制作
+            </span>
+            <span style={{ fontSize: '13px', color: '#6b6375' }}>Web Graphics</span>
+          </div>
+
+          <h3 style={{ margin: '0 0 12px', color: '#08060d', fontSize: '20px', wordBreak: 'break-word' }}>
+            ぷるぷるプリン
+          </h3>
+          <p style={{ fontSize: '14px', lineHeight: '1.6', margin: '0 0 16px', color: '#1b1315' }}>
+            授業でOpenGLを使って制作した作品を、Webブラウザ上で再現したインタラクティブ作品。頂点をドラッグしてプリンを変形させながら、柔らかな動きを体験できます。
+          </p>
+
+          <div style={{ marginBottom: '16px', fontSize: '14px', lineHeight: '1.6', color: '#1b1315' }}>
+            <strong style={{ color: '#08060d' }}>取り組みと学び:</strong>
+            <ul style={{ margin: '8px 0 0', paddingLeft: '20px', display: 'flex', flexDirection: 'column', gap: '6px' }}>
+              <li>OpenGLで制作した表現を、HTML / CSS / JavaScriptを用いてWeb上に再現</li>
+              <li>Canvas APIによる描画と、ドラッグ操作に応じたインタラクションを実装</li>
+            </ul>
+          </div>
+
+          <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap', marginBottom: '16px' }}>
+            <code>HTML</code>
+            <code>CSS</code>
+            <code>JavaScript</code>
+            <code>Canvas API</code>
+            <code>OpenGL</code>
+          </div>
+
+          <a
+            href="https://pudding-web-fawn.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-primary"
+            style={{ display: 'inline-block' }}
+          >
+            作品を見る↗︎
+          </a>
+        </div>
       </section>
 
       <hr style={{ border: 'none', borderTop: '1px solid var(--border)', margin: '30px auto', maxWidth: '680px' }} />
