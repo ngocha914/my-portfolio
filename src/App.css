@@ -28,6 +28,39 @@ body {
   min-height: 100vh;
 }
 
+.site-nav {
+  display: flex;
+  justify-content: flex-end;
+  gap: 20px;
+  max-width: 680px;
+  margin: 0 auto 56px;
+  padding: 4px 0;
+  font-size: 13px;
+}
+
+.site-nav a {
+  color: #6b6375;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.site-nav a:hover,
+.site-nav a:focus-visible {
+  color: #08060d;
+}
+
+.hero-actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.hero-actions .btn-primary,
+.hero-actions .btn-secondary {
+  margin-top: 0;
+}
+
 code {
   font-family: var(--mono);
   font-size: 12px;
@@ -123,5 +156,11 @@ p {
   }
   h1 {
     font-size: 28px !important;
+  }
+
+  .site-nav {
+    justify-content: center;
+    gap: 14px;
+    margin-bottom: 40px;
   }
 }

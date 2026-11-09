@@ -1,6 +1,13 @@
 export default function App() {
   return (
     <>
+      <nav className="site-nav" aria-label="メインナビゲーション">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#links">Links</a>
+      </nav>
+
       <section id="hero" style={{ padding: '0px 0px 10px', textAlign: 'center' }}>
         <h1 style={{ padding: '0px 0px 20px' }}>Web Engineer & PM</h1>
         <p style={{ maxWidth: '640px', margin: '0 auto 32px', color: 'var(--text)', lineHeight: '1.6' }}>
@@ -8,6 +15,10 @@ export default function App() {
           <br />
           React / Next.js によるフロントエンド開発経験を活かし、チームでのサイト制作に取り組んでいます。
         </p>
+        <div className="hero-actions">
+          <a href="#projects" className="btn-primary">制作物を見る</a>
+          <a href="#links" className="btn-secondary">お問い合わせ</a>
+        </div>
       </section>
 
       <hr style={{ border: 'none', borderTop: '1px solid var(--border)', margin: '0 auto', maxWidth: '680px' }} />
@@ -152,6 +163,17 @@ export default function App() {
             Webサイト開発において、プロジェクトマネージャーおよびフロントエンド開発を担当。昨年の開発経験を活かしてスケジュール策定やチーム内の連携を主導し、直前の仕様調整や本番デプロイまで粘り強くやり切り、期日通りのサイト公開を実現しました。また、UI/UXの改善やPDF閲覧等の仕様定義など、ユーザー体験を意識した機能実装にも貢献しました。
           </p>
 
+          <div style={{ marginBottom: '16px', fontSize: '14px', lineHeight: '1.6', color: '#1b1315' }}>
+            <strong style={{ color: '#08060d' }}>担当と成果:</strong>
+            <ul style={{ margin: '8px 0 0', paddingLeft: '20px', display: 'flex', flexDirection: 'column', gap: '6px' }}>
+              <li>12人の制作チームで、プロジェクトマネージャーとして進行を管理</li>
+              <li>開催期間2日間でアクティブユーザー3,206人、表示回数2.6万回を記録</li>
+              <li>プロジェクトマネージャーとして、スケジュール策定・チーム内連携・仕様調整を主導</li>
+              <li>フロントエンド開発と本番デプロイまで担当し、期日通りのサイト公開を実現</li>
+              <li>PDF閲覧などの仕様を整理し、来場者の使いやすさを意識したUI/UX改善に貢献</li>
+            </ul>
+          </div>
+
           <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap', marginBottom: '16px' }}>
             <code>PM</code>
             <code>Tanstack Start</code>
@@ -271,9 +293,19 @@ export default function App() {
           </h3>
 
           <p style={{ fontSize: '14px', lineHeight: '1.6', margin: '0 0 16px', color: '#1b1315' }}>
-            多くの外部来場者に向けた情報発信を行うため、開発チームの一員として「タイムテーブル」および「ご来場の際の注意点」など主要2ページの実装を担当。
+            多くの外部来場者に向けた情報発信を行うため、制作チームの一員として「タイムテーブル」および「ご来場の際の注意点」など主要2ページの実装を担当。
             Figmaを用いたデザイン部との連携や、スマートフォン閲覧を考慮した徹底的なレスポンシブ対応を実施しました。
           </p>
+
+          <div style={{ marginBottom: '16px', fontSize: '14px', lineHeight: '1.6', color: '#1b1315' }}>
+            <strong style={{ color: '#08060d' }}>担当と成果:</strong>
+            <ul style={{ margin: '8px 0 0', paddingLeft: '20px', display: 'flex', flexDirection: 'column', gap: '6px' }}>
+              <li>9人の制作チームの一員として、主要ページの実装を担当</li>
+              <li>タイムテーブルとご来場の際の注意点という主要2ページの実装を担当</li>
+              <li>Figmaのデザインをもとに、スマートフォンでも崩れないレスポンシブUIを実現</li>
+              <li>デザイン部と連携し、外部来場者向けの情報を分かりやすく整理</li>
+            </ul>
+          </div>
 
           <div style={{ marginBottom: '16px', fontSize: '14px', lineHeight: '1.6', color: '#1b1315' }}>
             <strong style={{ color: '#08060d' }}>取り組みと学び:</strong>
