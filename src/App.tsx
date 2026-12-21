@@ -1,3 +1,4 @@
+import { useEffect, useState } from 'react';
 import { PortfolioCard } from './components/PortfolioCard';
 
 const ExternalLink = ({ href, children, secondary = false, cardLink = false }: {
@@ -12,6 +13,15 @@ const ExternalLink = ({ href, children, secondary = false, cardLink = false }: {
 );
 
 export default function App() {
+  const [showBackToTop, setShowBackToTop] = useState(false);
+
+  useEffect(() => {
+    const updateVisibility = () => setShowBackToTop(window.scrollY > 400);
+    updateVisibility();
+    window.addEventListener('scroll', updateVisibility, { passive: true });
+    return () => window.removeEventListener('scroll', updateVisibility);
+  }, []);
+
   return (
     <>
       <nav className="site-nav" aria-label="メインナビゲーション">
@@ -164,6 +174,13 @@ export default function App() {
       <footer className="site-footer">
         <p className="footer-note">© 2026 Portfolio. All rights reserved.</p>
       </footer>
+
+      {showBackToTop && (
+        <a className="back-to-top" href="#hero" aria-label="ページの先頭へ戻る">
+          <span aria-hidden="true">↑</span>
+          <span className="back-to-top-label" aria-hidden="true">TOP</span>
+        </a>
+      )}
     </>
   );
 }
