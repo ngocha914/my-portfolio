@@ -56,6 +56,7 @@ export default function App() {
               <ul className="interests-list">
                 <li>React / TypeScript を用いたフロントエンド開発</li>
                 <li>チームでのプロダクト開発</li>
+                <li>AI・データサイエンスを活用したサービス開発</li>
               </ul>
             </div>
             <div>
